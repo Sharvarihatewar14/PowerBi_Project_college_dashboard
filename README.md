@@ -37,4 +37,4 @@ The objective is to turn academic data into an easy-to-understand visual report 
 
 ---
 
-*This repository currently contains the Power BI report file. Dashboard screenshots and any shareable source dataset can be added separately.*
+
